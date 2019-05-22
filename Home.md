@@ -146,6 +146,10 @@ Un vez haya terminado la instalación presione el botón de “Reiniciar Ahora�
 Cuando se le pida, saque el DVD de la unidad, cierre la unidad y presiones «Enter».
 Su computadora ahora está lista para Iniciar Linux Mint desde el disco duro.
 
+### Autores
+
+* Luis Miguel Baez Aponte - <lmbaeza@unal.edu.co>
+* Jorge Camilo Colmenares Santos- <jccolmenaress@unal.edu.co>
 
 
 ### Bibliografía
